@@ -6,3 +6,5 @@ Este repositório contém meus projetos em Python realizados durante o ano de **
 ***Nenhuma parte deste repositório foi copiado!*** Seu foco é totalmente para estudos da lógica de programação, estruturas condicionais e loops.
 
 Cada pasta é um projeto diferente dentro do nível do repositório, neste caso o iniciante, dentro de cada projeto há um arquivo README explicando de forma elaborada o que tem naquele projeto, junto de suas funcionalidades, quais programas foram utilizados, etc.
+
+Fontes utilizadas: https://www.w3schools.com/python/
